@@ -879,11 +879,11 @@ const summaryData = {
 
 
     "Family History": () =>
-      "Father — hypertension. No other significant family history reported.",
+      "Father : hypertension. No other significant family history reported.",
 
 
     "Personal History": () =>
-      "Non-smoker. Occasional alcohol use. Vegetarian diet.",
+      "Non-smoker, Occasional alcohol use, Vegetarian diet,",
 
 
     "Review of Systems": () =>
@@ -937,9 +937,7 @@ const summaryData = {
 };
 
 
-/* =========================================================
-   SUMMARY
-   ========================================================= */
+
 
 function setSummaryLang(
   language,
@@ -1041,9 +1039,6 @@ function buildSummary() {
 }
 
 
-/* =========================================================
-   CONSULT
-   ========================================================= */
 
 function buildConsultView() {
 
@@ -1116,9 +1111,7 @@ function buildConsultView() {
 }
 
 
-/* =========================================================
-   INIT
-   ========================================================= */
+
 
 document.addEventListener(
   "DOMContentLoaded",
